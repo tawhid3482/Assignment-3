@@ -4,6 +4,8 @@ PostgreSQL submission for Assignment 3. Create a fresh database, then run `schem
 
 ## ERD
 
+View the database design in [DrawSQL](https://drawsql.app/teams/saikat-1/diagrams/eventhive-database-design).
+
 ```mermaid
 erDiagram
     USERS ||--o{ EVENTS : "organizes (1:N)"
